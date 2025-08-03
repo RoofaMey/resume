@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Works ✦ Ruffa Mae Cunanan Gueco</title>
+  <link rel="stylesheet" type="text/css" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="images/rlogo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/fontfaceobserver/2.1.0/fontfaceobserver.standalone.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.1/tsparticles.bundle.min.js"></script>
+  <script>
+  const inter = new FontFaceObserver('Inter');
+  const vibes = new FontFaceObserver('Great Vibes');
+
+  Promise.all([inter.load(), vibes.load()]).then(() => {
+    document.body.classList.remove('fonts-loading');
+    document.body.classList.add('fonts-loaded');
+  });
+</script>
+
+<!--floating hearts-->
+</head>
+<body class="fonts-loading">
+<div id="floating-hearts"></div>
+    <header>
+        <h1 class="cursive">R</h1>
+        <div class="nav-buttons">
+          <a href="index.html" class="custom-btn">About Me</a>
+          <a href="works.html" class="custom-btn">Works</a>
+        </div>
+    </header>
+
+  <!--my artworks-->
+  <div class="works-container">
+    <h2 class="cursive section-title">Works <span class="line-decoration"></span></h2>
+    <div class="artworkspan">
+      <span class="category-tag">Art Works</span>
+    </div>
+
+    <div class="art-gallery">
+      <img src="images/lisa.jpg" alt="Lisa Manoban">
+      <img src="images/rose.jpg" alt="Rose">
+      <img src="images/jenny.jpg" alt="Jenny">
+      <img src="images/jisoo.jpg" alt="Jisoo">
+    </div>
+  </div>
+  
+  <script>
+  tsParticles.load("floating-hearts", {
+    fullScreen: { enable: true, zIndex: -1 },
+    particles: {
+      number: { value: 60 },
+      color: { value: "#ffb6c1" },
+      shape: { type: "char",
+        character: {
+          value: "❤",
+          font: "Noto Sans",
+          style: "",
+          weight: "400",
+          fill: true
+        }
+      },
+      opacity: { value: 0.6 },
+      size: {
+        value: 24,
+        random: { enable: true, minimumValue: 16 }
+      },
+      move: {
+        enable: true,
+        speed: 1,
+        direction: "none",
+        outMode: "bounce"
+      }
+    },
+    interactivity: {
+      events: {
+        onHover: { enable: true, mode: "repulse" },
+        onClick: { enable: true, mode: "push" }
+      },
+      modes: {
+        repulse: { distance: 100 },
+        push: { quantity: 4 }
+      }
+    },
+    background: {
+      color: "#fff"
+    }
+  });
+</script>
+
+</body>
+</html>
+<!--Ruffa Mae C. Gueco - BSIT 3A - resume/portfolio-->

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" type="text/css" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/fontfaceobserver/2.1.0/fontfaceobserver.standalone.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.1/tsparticles.bundle.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+  <link rel="icon" type="image/png" href="images/rlogo.png">
+  <script>
+  const inter = new FontFaceObserver('Inter');
+  const vibes = new FontFaceObserver('Great Vibes');
+
+  Promise.all([inter.load(), vibes.load()]).then(() => {
+    document.body.classList.remove('fonts-loading');
+    document.body.classList.add('fonts-loaded');
+  });
+  </script>
+
+  <title>Resume ✦ Ruffa Mae Cunanan Gueco</title>
+</head>
+
+<!--floating hearts-->
+<body class="fonts-loading">
+  <div id="floating-hearts"></div>
+    <header>
+        <h1 class="cursive">R</h1>
+        <div class="nav-buttons">
+          <a href="index.html" class="custom-btn">About Me</a>
+          <a href="works.html" class="custom-btn">Works</a>
+        </div>
+    </header>      
+
+    <!--all about me woohoo-->
+  <div class="container">
+    <div class="left-section" data-aos="fade-right">
+      <h2 class="cursive">Ruffa Mae Cunanan Gueco</h2>
+      <div class="tagline">An inspiring and motivated graphic designer and illustrator</div>
+      <p>
+        I am a <b>graphic designer</b> and an <b>illustrator</b> who strives for improvement and success. 
+        I believe that art has brought <i>beauty</i> to my world and now, I am pursuing it. The passion 
+        with strong determination and love has given me the chance for the creativity that I can give.
+      </p>
+      <p>
+        Still in the process of learning however I want to connect my creativity to the world to visualize 
+        what I truly want to see, bringing the imaginary into reality. As I am still currently in my third 
+        college year in Bachelor of Science in Information Technology, I want to share my works and my journey.
+      </p>
+
+      <!--my other info-->
+      <div class="tags">
+        <span>2003</span>
+        <span>Future Graphic Designer</span>
+        <span>Loves to Draw</span>
+      </div>
+
+      <!--my contact info-->
+      <div class="contact-info">
+        <p><img src="icons/email logo.png" alt="Email" class="icon">ruffaemecunanangueco@gmail.com</p>
+        <p><img src="icons/phone number logo.png" alt="Phone No." class="icon">095893538945</p>
+        <p><img src="icons/fb logo.png" alt="Facebook" class="icon">Ruffa Mae Cunanan Gueco</p>
+        <p><img src="icons/x logo.png" alt="x" class="icon">@rurumarts</p>
+      </div>
+    </div>
+
+    <!--my profile pic-->
+    <div class="right-section" data-aos="fade-left">
+      <img src="images/ruffa.jpg" alt="Ruffa Mae Cunanan Gueco" class="profile-img">
+      <div class="badges">
+        <span>graphic designer</span>
+        <span>it student</span>
+      </div>
+
+      <!--my education-->
+      <div class="education">
+        <h3 class="cursive" >Education</h3>
+        <ul>
+            <li class="edu-item">
+              <span class="edu-title">Dominican College of Tarlac<br> <span style="color: black;"><small>Bachelor of Science in Information Technology</small></span></span>
+              <span class="edu-years">2023 – 2025 (now)</span>
+            </li>
+            <li class="edu-item">
+              <span class="edu-title">Graphic Designer + Illustrator<br> <span style="color: black;"><small>X Art Commissioner</small></span></span>
+              <span class="edu-years">2020 – 2025 (now)</span>
+            </li>
+          </ul>          
+      </div>
+    </div>
+  </div>
+
+  <!--my skills section-->
+  <div class="skills-software-section" data-aos="zoom-in-up">
+    <div class="skills">
+      <h3 class="cursive">Personal Skills <span class="line-decoration"></span></h3>
+      <div class="skills-tags">
+        <span>time management</span>
+        <span>problem solving</span>
+        <span>creative thinking</span>
+        <span>team management</span>
+        <span>adaptability</span>
+        <span>attention to detail</span>
+        <span>motivation</span>
+        <span>collaboration</span>
+        <span>dependability</span>
+      </div>
+    </div>
+  
+    <!--my software experience-->
+    <div class="software">
+      <h3 class="cursive">Software <span class="line-decoration"></span></h3>
+      <div class="software-icons">
+        <img src="icons/canva.png" alt="Canva">
+        <img src="icons/ibispaint.png" alt="ibisPaint X">
+        <img src="icons/figma.png" alt="Figma">
+        <img src="icons/photoshop.png" alt="Photoshop">
+        <img src="icons/vs code.png" alt="Visual Studio">
+      </div>
+    </div>
+  </div>
+  
+  <div class="form-sections-wrapper">
+    <!-- my comment section -->
+    <div class="comment-section">
+      <h3 class="cursive">Leave a Comment</h3>
+      <form class="comment-form">
+        <input type="text" placeholder="Your Name" required>
+        <textarea placeholder="Your Comment" rows="4" required></textarea>
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+    </div>
+
+    <!-- my contact me section -->
+    <div class="contact-me-section">
+      <h3 class="cursive">Contact Me</h3>
+      <form class="contact-form" action="mailto:ruffaemecunanangueco@gmail.com" method="post" enctype="text/plain">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="download-resume">
+    <a href="resume pdf/resume - ruffa mae cunanan gueco.pdf" download class="custom-btn resume-btn">Download Resume (.pdf)</a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 700,
+      once: true,
+    });
+  </script>
+  
+<script>
+  const form = document.querySelector('.comment-form');
+  const commentList = document.createElement('div');
+  commentList.className = 'submitted-comments';
+  form.parentNode.appendChild(commentList);
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    const name = form.querySelector('input').value.trim();
+    const comment = form.querySelector('textarea').value.trim();
+
+    if (name && comment) {
+      const newComment = document.createElement('div');
+      newComment.classList.add('comment-entry');
+      newComment.innerHTML = `<strong>${name}</strong><p>${comment}</p>`;
+      commentList.appendChild(newComment);
+
+      form.reset();
+    }
+  });
+</script>
+
+<script>
+  tsParticles.load("floating-hearts", {
+    fullScreen: { enable: true, zIndex: -1 },
+    particles: {
+      number: { value: 60 },
+      color: { value: "#ffb6c1" },
+      shape: { type: "char",
+        character: {
+          value: "❤",
+          font: "Noto Sans",
+          style: "",
+          weight: "400",
+          fill: true
+        }
+      },
+      opacity: { value: 0.6 },
+      size: {
+        value: 24,
+        random: { enable: true, minimumValue: 16 }
+      },
+      move: {
+        enable: true,
+        speed: 1,
+        direction: "none",
+        outMode: "bounce"
+      }
+    },
+    interactivity: {
+      events: {
+        onHover: { enable: true, mode: "repulse" },
+        onClick: { enable: true, mode: "push" }
+      },
+      modes: {
+        repulse: { distance: 100 },
+        push: { quantity: 4 }
+      }
+    },
+    background: {
+      color: "#fff"
+    }
+  });
+</script>
+
+</body>
+</html>
+<!--Ruffa Mae C. Gueco - BSIT 3A - resume/portfolio-->
